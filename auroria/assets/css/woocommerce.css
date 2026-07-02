@@ -1,0 +1,119 @@
+/*
+ * Auroria - WooCommerce + wallet layer
+ */
+
+/* Shop grid */
+.woocommerce ul.products{ display:grid; gap:var(--auroria-gap); grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); list-style:none; padding:0; }
+.woocommerce ul.products li.product{
+	background:var(--auroria-surface); border:1px solid var(--auroria-border); border-radius:var(--auroria-radius);
+	padding:1.4rem 1.4rem 1.8rem; box-shadow:var(--auroria-shadow-sm); position:relative; overflow:hidden;
+	transition:transform var(--auroria-speed) var(--auroria-ease), box-shadow var(--auroria-speed) var(--auroria-ease);
+}
+.woocommerce ul.products li.product:hover{ transform:translateY(-8px); box-shadow:var(--auroria-shadow); }
+.woocommerce ul.products li.product img{ border-radius:var(--auroria-radius-sm); margin-bottom:1rem; aspect-ratio:1/1; object-fit:cover; }
+.woocommerce ul.products li.product .woocommerce-loop-product__title{ font-size:1.05rem; font-weight:700; color:var(--auroria-ink); margin:.3rem 0; }
+.woocommerce ul.products li.product .price{ color:var(--auroria-primary); font-weight:800; font-size:1.1rem; }
+.woocommerce ul.products li.product .price del{ color:var(--auroria-muted); font-weight:400; opacity:.7; margin-inline-end:.4rem; }
+.woocommerce span.onsale{
+	position:absolute; top:1rem; inset-inline-start:1rem; background:linear-gradient(120deg,var(--auroria-accent),var(--auroria-primary));
+	color:#fff; border-radius:999px; padding:.3rem .9rem; font-size:.75rem; font-weight:800; min-height:auto; min-width:auto; line-height:1.6;
+}
+.woocommerce ul.products li.product .button, .woocommerce #respond input#submit, .woocommerce a.button, .woocommerce button.button{
+	display:inline-flex; align-items:center; justify-content:center; gap:.4rem; border-radius:999px; font-weight:700;
+	background:var(--auroria-ink); color:#fff; padding:.75rem 1.5rem; border:none; cursor:pointer;
+	transition:transform var(--auroria-speed) var(--auroria-ease), background var(--auroria-speed) var(--auroria-ease);
+}
+.woocommerce ul.products li.product .button:hover, .woocommerce a.button:hover, .woocommerce button.button:hover{
+	background:var(--auroria-primary); transform:translateY(-2px); color:#fff;
+}
+.woocommerce ul.products li.product .added_to_cart{ margin-inline-start:.6rem; font-size:.8rem; }
+
+/* Star ratings */
+.woocommerce .star-rating{ color:var(--auroria-accent); }
+.woocommerce .star-rating::before{ color:var(--auroria-border); }
+
+/* Single product */
+.woocommerce div.product .woocommerce-product-gallery{ border-radius:var(--auroria-radius); overflow:hidden; }
+.woocommerce div.product p.price, .woocommerce div.product span.price{ color:var(--auroria-primary); font-size:1.6rem; font-weight:800; }
+.woocommerce div.product .summary{ padding-inline-start:1rem; }
+.woocommerce div.product form.cart{ display:flex; align-items:center; gap:1rem; flex-wrap:wrap; margin-top:1.5rem; }
+.woocommerce div.product form.cart .quantity{ display:flex; }
+.woocommerce div.product form.cart .quantity input{ width:70px; text-align:center; border-radius:var(--auroria-radius-sm) 0 0 var(--auroria-radius-sm); }
+.woocommerce div.product .single_add_to_cart_button{ border-radius:0 999px 999px 0; padding:.9rem 2.2rem; }
+
+/* Cart / checkout tables */
+.woocommerce table.shop_table{ border-collapse:collapse; width:100%; border:1px solid var(--auroria-border); border-radius:var(--auroria-radius); overflow:hidden; }
+.woocommerce table.shop_table th{ background:var(--auroria-surface-alt); padding:1rem; text-align:start; }
+.woocommerce table.shop_table td{ padding:1rem; border-top:1px solid var(--auroria-border); }
+.woocommerce-cart table.cart img{ border-radius:var(--auroria-radius-sm); width:64px; }
+.woocommerce #payment div.payment_box{ background:var(--auroria-surface-alt); border-radius:var(--auroria-radius); }
+.woocommerce-checkout #payment ul.payment_methods{ border:none; }
+
+/* Notices */
+.woocommerce-message, .woocommerce-info, .woocommerce-error, .woocommerce-noreviews, .woocommerce-store-notice{
+	border-radius:var(--auroria-radius); border:1px solid var(--auroria-border); background:var(--auroria-surface-alt);
+	padding:1rem 1.4rem!important; box-shadow:var(--auroria-shadow-sm); list-style:none;
+}
+.woocommerce-message::before{ color:var(--auroria-success); }
+.woocommerce-error::before{ color:var(--auroria-danger); }
+
+/* My account dashboard */
+.woocommerce-account .woocommerce-MyAccount-navigation{
+	background:var(--auroria-surface-alt); border-radius:var(--auroria-radius); padding:1rem; border:1px solid var(--auroria-border);
+}
+.woocommerce-account .woocommerce-MyAccount-navigation ul li{ margin-bottom:.3rem; }
+.woocommerce-account .woocommerce-MyAccount-navigation ul li a{
+	display:block; padding:.7rem 1rem; border-radius:var(--auroria-radius-sm); color:var(--auroria-ink); font-weight:600;
+}
+.woocommerce-account .woocommerce-MyAccount-navigation ul li.is-active a, .woocommerce-account .woocommerce-MyAccount-navigation ul li a:hover{
+	background:var(--auroria-primary); color:#fff;
+}
+.woocommerce-account .woocommerce-MyAccount-content{
+	background:var(--auroria-surface); border:1px solid var(--auroria-border); border-radius:var(--auroria-radius); padding:2rem;
+}
+
+/* Mini cart drawer */
+.auroria-mini-cart{
+	position:fixed; top:0; inset-inline-end:0; height:100vh; width:min(420px,92vw); background:var(--auroria-surface);
+	box-shadow:var(--auroria-shadow-lg); z-index:200; transform:translateX(110%); transition:transform .4s var(--auroria-ease);
+	display:flex; flex-direction:column; padding:1.6rem;
+}
+[dir="rtl"] .auroria-mini-cart{ transform:translateX(-110%); }
+.auroria-mini-cart.is-open{ transform:translateX(0); }
+.auroria-mini-cart__overlay{
+	position:fixed; inset:0; background:rgba(18,18,28,.45); z-index:190; opacity:0; visibility:hidden; transition:opacity .3s;
+}
+.auroria-mini-cart__overlay.is-open{ opacity:1; visibility:visible; }
+.auroria-mini-cart__head{ display:flex; justify-content:space-between; align-items:center; margin-bottom:1.4rem; }
+.auroria-mini-cart .widget_shopping_cart_content{ overflow-y:auto; flex:1; }
+.auroria-mini-cart-close{ width:36px; height:36px; border-radius:50%; border:1px solid var(--auroria-border); background:var(--auroria-surface-alt); cursor:pointer; }
+
+/* ==========================================================================
+   Wallet compatibility layer
+   Works with the common WooCommerce wallet plugins (e.g. "WooCommerce
+   Wallet System", YITH WooCommerce Wallet, WC Wallet) by styling their
+   generic markup, plus Auroria's own [auroria_wallet_balance] shortcode.
+   ========================================================================== */
+.auroria-wallet-card{
+	background:linear-gradient(135deg,var(--auroria-primary),var(--auroria-primary-dark));
+	color:#fff; border-radius:var(--auroria-radius-lg); padding:2rem; position:relative; overflow:hidden;
+	box-shadow:var(--auroria-shadow);
+}
+.auroria-wallet-card::after{
+	content:""; position:absolute; width:220px; height:220px; border-radius:50%; background:rgba(255,255,255,.12);
+	top:-80px; inset-inline-end:-60px;
+}
+.auroria-wallet-card__label{ font-size:.85rem; opacity:.85; text-transform:uppercase; letter-spacing:.08em; }
+.auroria-wallet-card__amount{ font-family:var(--auroria-font-heading); font-size:2.4rem; font-weight:800; margin:.3rem 0 1rem; }
+.auroria-wallet-card__actions{ display:flex; gap:.8rem; flex-wrap:wrap; }
+.auroria-wallet-card__actions a{
+	background:rgba(255,255,255,.16); color:#fff; padding:.6rem 1.2rem; border-radius:999px; font-weight:700; font-size:.9rem;
+}
+.auroria-wallet-card__actions a:hover{ background:#fff; color:var(--auroria-primary); }
+
+/* Generic wallet plugin table/shortcode markup gets the same visual language */
+.woo_wallet_transaction_table, .wallet-transactions-table, table.shop_table.wallet_history{
+	border-collapse:collapse; width:100%; border:1px solid var(--auroria-border); border-radius:var(--auroria-radius); overflow:hidden;
+}
+.woo_wallet_transaction_table th, .wallet-transactions-table th{ background:var(--auroria-surface-alt); padding:.9rem; }
+.woo_wallet_transaction_table td, .wallet-transactions-table td{ padding:.9rem; border-top:1px solid var(--auroria-border); }

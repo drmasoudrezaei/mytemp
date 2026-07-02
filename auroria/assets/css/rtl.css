@@ -1,0 +1,17 @@
+/*
+ * Auroria — RTL overrides.
+ * Most rules in style.css already use logical properties (inset-inline-*,
+ * margin-inline, padding-inline) so they flip automatically. This file
+ * only patches the few physical-direction exceptions.
+ */
+body{ direction:rtl; }
+
+.auroria-nav a::after{ right:0; left:auto; }
+
+.auroria-hero__eyebrow svg,
+.auroria-wallet-pill svg{ transform:scaleX(-1); }
+
+.auroria-blob--1{ left:auto; right:-8%; }
+.auroria-blob--2{ right:auto; left:-10%; }
+
+.woocommerce div.product .summary{ padding-inline-start:0; padding-inline-end:1rem; }

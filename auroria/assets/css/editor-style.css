@@ -1,0 +1,26 @@
+/* Block editor preview styles — mirrors the front-end design tokens so
+   content authors see a close approximation of the live output. */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap");
+
+body{
+	font-family:"Inter","Vazirmatn",sans-serif;
+	color:#3d3d55;
+	max-width:900px;
+}
+h1,h2,h3,h4,h5,h6{
+	font-family:"Poppins","Vazirmatn",sans-serif;
+	color:#12121c;
+	font-weight:700;
+}
+a{ color:#6d5efc; }
+.wp-block-button__link{
+	background:linear-gradient(120deg,#6d5efc,#4c3ff0);
+	border-radius:999px;
+	font-weight:700;
+}
+.wp-block-quote{
+	border-inline-start:4px solid #6d5efc;
+	background:#f6f5ff;
+	padding:1rem 1.4rem;
+	border-radius:12px;
+}
