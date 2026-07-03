@@ -46,6 +46,14 @@ Tags: e-commerce, custom-colors, custom-logo, custom-menu, editor-style, feature
 	--auroria-ease:cubic-bezier(.22,1,.36,1);
 }
 
+/* Used when "Load Google Fonts" is switched off in Theme Settings — e.g.
+   for Iran-hosted sites where Google's CDN is often blocked or slow.
+   Falls back to whichever fa/ar-capable font the visitor's OS ships. */
+body.auroria-fonts-system{
+	--auroria-font-heading:-apple-system,BlinkMacSystemFont,"Segoe UI","Vazirmatn",Tahoma,Arial,sans-serif;
+	--auroria-font-body:-apple-system,BlinkMacSystemFont,"Segoe UI","Vazirmatn",Tahoma,Arial,sans-serif;
+}
+
 [data-auroria-theme="dark"]{
 	--auroria-ink:#f4f4ff;
 	--auroria-body:#c9c9e6;
@@ -203,6 +211,14 @@ body.auroria-motion-off .auroria-bg{ display:none; }
 }
 .auroria-wallet-pill svg{ width:18px; height:18px; }
 
+.auroria-lang-switcher{ display:flex; align-items:center; gap:.3rem; padding:.3rem; border-radius:999px; background:var(--auroria-surface-alt); border:1px solid var(--auroria-border); }
+.auroria-lang-switcher a{
+	display:inline-flex; align-items:center; justify-content:center; min-width:34px; height:30px; padding-inline:.5rem;
+	border-radius:999px; font-size:.75rem; font-weight:800; color:var(--auroria-muted);
+}
+.auroria-lang-switcher a:hover{ color:var(--auroria-ink); }
+.auroria-lang-switcher a.is-current{ background:var(--auroria-primary); color:#fff; }
+
 .auroria-mobile-toggle{ display:none; width:44px; height:44px; border-radius:50%; border:1px solid var(--auroria-border); background:var(--auroria-surface-alt); }
 .auroria-mobile-toggle span{ display:block; width:18px; height:2px; margin:4px auto; background:var(--auroria-ink); border-radius:2px; transition:.3s; }
 @media (max-width:960px){
@@ -320,6 +336,11 @@ input:focus, textarea:focus, select:focus{ outline:none; border-color:var(--auro
 .comment-author img{ border-radius:50%; }
 .comment-metadata{ font-size:.85rem; color:var(--auroria-muted); margin-bottom:.6rem; }
 .comment-respond{ margin-top:2rem; }
+
+/* Polylang / WPML switchers placed in menus or widgets (instead of, or in
+   addition to, the header slot rendered by auroria_language_switcher()). */
+.menu .pll-parent-menu-item > a, .wpml-ls-item a{ display:flex; align-items:center; gap:.4rem; }
+.wpml-ls-legacy-list-horizontal, ul.wpml-ls-legacy-dropdown{ border:none!important; }
 
 /* Utilities */
 .auroria-tag{ display:inline-block; padding:.3rem .8rem; border-radius:999px; background:var(--auroria-surface-alt); font-size:.8rem; font-weight:600; color:var(--auroria-primary); }

@@ -8,9 +8,11 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: e-commerce, custom-colors, custom-logo, custom-menu, editor-style, featured-images, full-width-template, rtl-language-support, threaded-comments, translation-ready, wide-blocks
 
 A modern, professional personal + WooCommerce theme with animated
-backgrounds, a full Customizer, wallet-plugin compatibility, and a
-homepage built from optional, toggleable sections so you can add any
-element you want without touching PHP.
+backgrounds, a full Customizer *and* a dedicated wp-admin "Auroria
+Settings" page, wallet-plugin compatibility, built-in Persian/Arabic/
+English (fa/ar/en) readiness with automatic RTL, and a homepage built
+from optional, toggleable sections so you can add any element you want
+without touching PHP.
 
 == Installation ==
 
@@ -18,12 +20,62 @@ element you want without touching PHP.
 2. In wp-admin, go to Appearance > Themes and activate Auroria.
 3. Go to Appearance > Menus and assign a menu to "Primary Menu" (and
    optionally "Footer Menu").
-4. Go to Appearance > Customize > Auroria Theme Options to set your
-   colors, hero text, animated background settings, social links and
-   which homepage sections are visible.
+4. Go to Appearance > Customize > Auroria Theme Options — or the
+   dedicated **Auroria Settings** page in the wp-admin sidebar menu, see
+   below — to set your colors, hero text, animated background settings,
+   social links and which homepage sections are visible.
 5. If you use WooCommerce, activate the plugin — Auroria automatically
    loads its WooCommerce-specific styles and integration code
    (inc/woocommerce.php only loads when WooCommerce is active).
+
+== Auroria Settings (dedicated admin page) ==
+
+Besides the live-preview Customizer, Auroria adds its own top-level
+**Auroria Settings** menu item in wp-admin (next to Appearance) so every
+option is also reachable as a classic settings screen, with tabs:
+
+* **General & Language** — force RTL, Google Fonts on/off, language
+  switcher visibility, footer credit text, plus a read-out of your
+  current site language/text direction and whether a multilingual
+  plugin was detected.
+* **Design** — brand colors, corner roundness, animated background.
+* **Homepage** — hero copy/buttons and the homepage section toggles.
+* **Social Links** — Instagram, Telegram, X, YouTube, LinkedIn, WhatsApp.
+* **Wallet** — header wallet pill visibility.
+
+Both screens write to the exact same values (WordPress theme_mods), so
+changing something in one place instantly shows up in the other — use
+whichever UI you prefer.
+
+== Persian, Arabic & English (trilingual) sites ==
+
+Auroria is built with a Persian-first, trilingual (fa/ar/en) site in
+mind:
+
+* **Persian as the primary language:** set Settings > General > Site
+  Language to "فارسی" (Persian) — Auroria's "Auroria Settings > General &
+  Language" tab shows you exactly where that is and confirms the
+  resulting text direction. The theme's own UI strings ship translated
+  in `languages/auroria-fa_IR.po`/`.mo` (Persian) and
+  `languages/auroria-ar.po`/`.mo` (Arabic) — English is the source
+  language and needs no file.
+* **Automatic RTL:** Persian and Arabic already render right-to-left
+  automatically (`assets/css/rtl.css` is enqueued whenever `is_rtl()` is
+  true). Use "Force RTL layout" in Auroria Settings if you want RTL
+  under a different site language.
+* **Persian/Arabic-friendly fonts:** Vazirmatn (covers Persian + Arabic
+  script beautifully) is paired with Poppins/Inter for Latin text. If
+  Google Fonts is slow or blocked for part of your audience, switch
+  "Load Google Fonts" off in Auroria Settings to fall back to each
+  visitor's local system font stack instead.
+* **Actual trilingual content (fa + ar + en posts/products):**
+  translating content itself is a job for a multilingual plugin, not a
+  theme — install the free **Polylang** plugin (or **WPML**) and set up
+  your three languages there. Auroria detects either plugin
+  automatically and renders a themed language switcher in the header
+  (`auroria_language_switcher()` in inc/language.php); toggle it under
+  "Show language switcher in header". Polylang/WPML switchers placed in
+  a menu or widget instead are styled too.
 
 == Building your homepage ==
 
@@ -119,6 +171,11 @@ does not ship a binary placeholder) so it appears in Appearance > Themes.
 
 = 1.0.0 =
 * Initial release.
+* Dedicated "Auroria Settings" wp-admin page alongside the Customizer.
+* Persian (fa_IR) and Arabic (ar) translations bundled; Persian-first
+  trilingual (fa/ar/en) guidance, automatic/forceable RTL, Google Fonts
+  on/off with a system-font fallback, and Polylang/WPML-aware language
+  switcher.
 
 == Credits ==
 

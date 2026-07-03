@@ -1,0 +1,698 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Auroria
+# This file is distributed under the same license as the Auroria package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+
+msgid ""
+msgstr ""
+"Project-Id-Version: Auroria 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-03 20:55+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: 404.php:18
+msgid "This page took a wrong turn"
+msgstr ""
+
+#: 404.php:19
+msgid ""
+"The page you were looking for doesn't exist. Try searching for what you "
+"need, or head back home."
+msgstr ""
+
+#: 404.php:22
+msgid "Back to Home"
+msgstr ""
+
+#: archive.php:22
+msgid "Archive"
+msgstr ""
+
+#: comments.php:24
+msgid "One thought"
+msgstr ""
+
+#: comments.php:28
+#, php-format
+msgid "%s thought"
+msgid_plural "%s thoughts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:48
+msgid "Comments are closed."
+msgstr ""
+
+#: footer.php:30
+msgid "Footer"
+msgstr ""
+
+#: footer.php:45 inc/customizer.php:284 inc/theme-settings.php:48
+msgid "Built with Auroria — add anything you like from here."
+msgstr ""
+
+#: functions.php:54 header.php:54
+msgid "Primary"
+msgstr ""
+
+#: functions.php:59
+msgid "Secondary"
+msgstr ""
+
+#: functions.php:64
+msgid "Accent"
+msgstr ""
+
+#: functions.php:69
+msgid "Ink"
+msgstr ""
+
+#: functions.php:74
+msgid "Surface"
+msgstr ""
+
+#: functions.php:79
+msgid "Surface Alt"
+msgstr ""
+
+#: functions.php:92
+msgid "Primary Menu"
+msgstr ""
+
+#: functions.php:93
+msgid "Footer Menu"
+msgstr ""
+
+#: functions.php:115
+msgid "Blog Sidebar"
+msgstr ""
+
+#: functions.php:117
+msgid "Shown on blog posts and archive pages."
+msgstr ""
+
+#: functions.php:125
+msgid "Shop Sidebar"
+msgstr ""
+
+#: functions.php:127
+msgid "Shown on WooCommerce shop and product pages."
+msgstr ""
+
+#: functions.php:137
+#, php-format
+msgid "Footer Column %d"
+msgstr ""
+
+#: functions.php:139
+msgid "An easy drop zone — add any widget or block here."
+msgstr ""
+
+#: functions.php:148
+msgid "Homepage Extra"
+msgstr ""
+
+#: functions.php:150
+msgid ""
+"Optional widget area rendered near the bottom of the homepage — drop in "
+"anything you like."
+msgstr ""
+
+#: header.php:22
+msgid "Skip to content"
+msgstr ""
+
+#: header.php:68
+msgid "Toggle dark mode"
+msgstr ""
+
+#: header.php:77
+msgid "Toggle navigation menu"
+msgstr ""
+
+#: inc/customizer.php:19
+msgid "Auroria Theme Options"
+msgstr ""
+
+#: inc/customizer.php:25
+msgid "Colors"
+msgstr ""
+
+#: inc/customizer.php:30 inc/theme-settings.php:57
+msgid "Primary color"
+msgstr ""
+
+#: inc/customizer.php:31 inc/theme-settings.php:62
+msgid "Secondary color"
+msgstr ""
+
+#: inc/customizer.php:32 inc/theme-settings.php:67
+msgid "Accent color"
+msgstr ""
+
+#: inc/customizer.php:59 inc/theme-settings.php:72
+msgid "Corner roundness (px)"
+msgstr ""
+
+#: inc/customizer.php:65
+msgid "Animated Background"
+msgstr ""
+
+#: inc/customizer.php:67
+msgid ""
+"Controls the floating gradient blobs and canvas particle field used site-"
+"wide. Automatically disabled for visitors who request reduced motion."
+msgstr ""
+
+#: inc/customizer.php:77 inc/theme-settings.php:78
+msgid "Enable animated background"
+msgstr ""
+
+#: inc/customizer.php:87 inc/theme-settings.php:83
+msgid "Particle density"
+msgstr ""
+
+#: inc/customizer.php:93
+msgid "Language, RTL & Fonts"
+msgstr ""
+
+#: inc/customizer.php:95
+msgid ""
+"Your site language is set under Settings > General — Auroria automatically "
+"switches to a right-to-left layout for Persian/Arabic. Use the options below "
+"for finer control, and see Auroria Settings in the admin menu for the full "
+"trilingual (fa/ar/en) guide."
+msgstr ""
+
+#: inc/customizer.php:105 inc/theme-settings.php:29
+msgid "Force RTL layout regardless of site language"
+msgstr ""
+
+#: inc/customizer.php:115
+msgid "Load Poppins/Inter/Vazirmatn from Google Fonts"
+msgstr ""
+
+#: inc/customizer.php:116 inc/theme-settings.php:36
+msgid ""
+"Turn off to use each visitor's local system fonts instead — recommended if "
+"Google Fonts is slow or blocked for your audience."
+msgstr ""
+
+#: inc/customizer.php:126 inc/theme-settings.php:41
+msgid "Show language switcher in header"
+msgstr ""
+
+#: inc/customizer.php:127
+msgid ""
+"Only appears once a multilingual plugin (Polylang or WPML) is active and "
+"configured with more than one language."
+msgstr ""
+
+#: inc/customizer.php:132
+msgid "Homepage Hero"
+msgstr ""
+
+#: inc/customizer.php:137 inc/theme-settings.php:95
+#: template-parts/home/hero.php:13
+msgid "Welcome"
+msgstr ""
+
+#: inc/customizer.php:143 inc/theme-settings.php:94
+msgid "Eyebrow text"
+msgstr ""
+
+#: inc/customizer.php:147 inc/theme-settings.php:100
+#: template-parts/home/hero.php:14
+msgid "Design that moves with you"
+msgstr ""
+
+#: inc/customizer.php:153 inc/theme-settings.php:99
+msgid "Hero title"
+msgstr ""
+
+#: inc/customizer.php:157 inc/theme-settings.php:105
+#: template-parts/home/hero.php:15
+msgid "moves with you"
+msgstr ""
+
+#: inc/customizer.php:163 inc/theme-settings.php:104
+msgid "Gradient highlight (must be part of the title)"
+msgstr ""
+
+#: inc/customizer.php:164
+msgid ""
+"This exact phrase inside the title above gets the animated gradient effect."
+msgstr ""
+
+#: inc/customizer.php:168 inc/theme-settings.php:110
+msgid ""
+"A personal + WooCommerce theme with motion-rich backgrounds, a full "
+"Customizer, and building blocks for any element you want to add."
+msgstr ""
+
+#: inc/customizer.php:174 inc/theme-settings.php:109
+msgid "Hero subtitle"
+msgstr ""
+
+#: inc/customizer.php:178 inc/theme-settings.php:115
+#: template-parts/home/hero.php:27
+msgid "Shop Now"
+msgstr ""
+
+#: inc/customizer.php:184 inc/theme-settings.php:114
+msgid "Primary button text"
+msgstr ""
+
+#: inc/customizer.php:194 inc/theme-settings.php:119
+msgid "Primary button URL"
+msgstr ""
+
+#: inc/customizer.php:198 inc/theme-settings.php:125
+#: template-parts/home/hero.php:29
+msgid "Learn More"
+msgstr ""
+
+#: inc/customizer.php:204 inc/theme-settings.php:124
+msgid "Secondary button text"
+msgstr ""
+
+#: inc/customizer.php:214 inc/theme-settings.php:129
+msgid "Secondary button URL"
+msgstr ""
+
+#: inc/customizer.php:219
+msgid "Homepage Sections"
+msgstr ""
+
+#: inc/customizer.php:221
+msgid ""
+"Toggle the ready-made sections on front-page.php. Turn any of these off if "
+"you would rather build the homepage yourself with the block editor + a "
+"static front page."
+msgstr ""
+
+#: inc/customizer.php:225 inc/theme-settings.php:134
+msgid "Show hero section"
+msgstr ""
+
+#: inc/customizer.php:226 inc/theme-settings.php:139
+msgid "Show features grid"
+msgstr ""
+
+#: inc/customizer.php:227 inc/theme-settings.php:144
+msgid "Show featured products (requires WooCommerce)"
+msgstr ""
+
+#: inc/customizer.php:228 inc/theme-settings.php:149
+msgid "Show scrolling logo/text marquee"
+msgstr ""
+
+#: inc/customizer.php:229 inc/theme-settings.php:154
+msgid "Show call-to-action band"
+msgstr ""
+
+#: inc/customizer.php:230 inc/theme-settings.php:159
+msgid "Show \"Homepage Extra\" widget area"
+msgstr ""
+
+#: inc/customizer.php:247 inc/theme-settings.php:165
+msgid "Social Links"
+msgstr ""
+
+#: inc/customizer.php:267
+msgid "Wallet Display"
+msgstr ""
+
+#: inc/customizer.php:269
+msgid ""
+"Auroria auto-detects popular WooCommerce wallet plugins (WooCommerce Wallet "
+"System, YITH Wallet, WC Wallet). These options control how/where the balance "
+"is shown."
+msgstr ""
+
+#: inc/customizer.php:279 inc/theme-settings.php:180
+msgid "Show wallet balance pill in the header (logged-in users)"
+msgstr ""
+
+#: inc/customizer.php:290 inc/theme-settings.php:47
+msgid "Footer credit text"
+msgstr ""
+
+#: inc/template-functions.php:65
+msgid "Edit"
+msgstr ""
+
+#: inc/template-functions.php:68
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: inc/template-functions.php:115
+msgid "Auroria"
+msgstr ""
+
+#: inc/template-functions.php:120
+msgid "Auroria: Call to action banner"
+msgstr ""
+
+#: inc/template-functions.php:121
+msgid "A gradient call-to-action band with a heading, text and button."
+msgstr ""
+
+#: inc/template-functions.php:126
+msgid "Ready to get started?"
+msgstr ""
+
+#: inc/template-functions.php:129
+msgid ""
+"Add your own pitch here — this block is a normal Group block, style it "
+"however you like."
+msgstr ""
+
+#: inc/template-functions.php:133
+msgid "Get Started"
+msgstr ""
+
+#: inc/template-tags.php:44
+msgid "by"
+msgstr ""
+
+#: inc/template-tags.php:57
+msgid ", "
+msgstr ""
+
+#: inc/template-tags.php:62
+msgctxt "list item separator"
+msgid ", "
+msgstr ""
+
+#: inc/template-tags.php:71
+msgid "Leave a comment"
+msgstr ""
+
+#: inc/template-tags.php:72
+msgid "1 Comment"
+msgstr ""
+
+#: inc/template-tags.php:73
+msgid "% Comments"
+msgstr ""
+
+#: inc/template-tags.php:82 template-parts/content/content-page.php:41
+#, php-format
+msgid "Edit <span class=\"screen-reader-text\">%s</span>"
+msgstr ""
+
+#: inc/theme-settings.php:25
+msgid "General & Language"
+msgstr ""
+
+#: inc/theme-settings.php:30
+msgid ""
+"Site language is set under Settings > General. Persian and Arabic already "
+"render RTL automatically — use this only to force RTL under another language."
+msgstr ""
+
+#: inc/theme-settings.php:35
+msgid "Load Poppins / Inter / Vazirmatn from Google Fonts"
+msgstr ""
+
+#: inc/theme-settings.php:42
+msgid ""
+"Only appears once Polylang or WPML is active and configured with more than "
+"one language."
+msgstr ""
+
+#: inc/theme-settings.php:53
+msgid "Design"
+msgstr ""
+
+#: inc/theme-settings.php:90
+msgid "Homepage"
+msgstr ""
+
+#: inc/theme-settings.php:176 inc/wallet.php:178
+msgid "Wallet"
+msgstr ""
+
+#: inc/theme-settings.php:190 inc/theme-settings.php:191
+#: inc/theme-settings.php:258
+msgid "Auroria Settings"
+msgstr ""
+
+#: inc/theme-settings.php:261
+msgid "Settings saved."
+msgstr ""
+
+#: inc/theme-settings.php:279
+#, php-format
+msgid ""
+"Current site language: %1$s — change it under %2$s if you want Persian, "
+"Arabic or English to be the primary language WordPress itself uses (admin "
+"emails, date formats, etc.)."
+msgstr ""
+
+#: inc/theme-settings.php:281
+msgid "Settings > General"
+msgstr ""
+
+#: inc/theme-settings.php:289
+#, php-format
+msgid "Current text direction: %s"
+msgstr ""
+
+#: inc/theme-settings.php:290
+msgid "RTL (right-to-left)"
+msgstr ""
+
+#: inc/theme-settings.php:290
+msgid "LTR (left-to-right)"
+msgstr ""
+
+#: inc/theme-settings.php:296
+msgid "Multilingual plugin detected — the header language switcher is active."
+msgstr ""
+
+#: inc/theme-settings.php:300
+msgid "No multilingual plugin detected yet."
+msgstr ""
+
+#: inc/theme-settings.php:302
+msgid ""
+"For a real trilingual site (Persian + Arabic + English), install the free "
+"Polylang plugin (or WPML) — Auroria automatically styles its language "
+"switcher once it is configured."
+msgstr ""
+
+#: inc/theme-settings.php:312
+msgid ""
+"Auroria auto-detects WooCommerce Wallet System, YITH WooCommerce Wallet, or "
+"a generic user-meta wallet. To wire in a different plugin, use the "
+"auroria_wallet_provider filter documented in inc/wallet.php."
+msgstr ""
+
+#: inc/theme-settings.php:336
+msgid "Save Changes"
+msgstr ""
+
+#: inc/theme-settings.php:343
+#, php-format
+msgid "These settings are shared with the live-preview Customizer — %s."
+msgstr ""
+
+#: inc/theme-settings.php:344
+msgid "open it here"
+msgstr ""
+
+#: inc/theme-settings.php:364
+msgid "Enabled"
+msgstr ""
+
+#: inc/wallet.php:145
+msgid "Wallet Balance"
+msgstr ""
+
+#: inc/wallet.php:148
+msgid "View Wallet"
+msgstr ""
+
+#: inc/wallet.php:149
+msgid "Top Up"
+msgstr ""
+
+#: inc/woocommerce.php:89
+msgid "Open cart"
+msgstr ""
+
+#: inc/woocommerce.php:105
+msgid "Shopping cart"
+msgstr ""
+
+#: inc/woocommerce.php:107
+msgid "Your Cart"
+msgstr ""
+
+#: inc/woocommerce.php:108
+msgid "Close cart"
+msgstr ""
+
+#: search.php:25
+#, php-format
+msgid "Search Results for: %s"
+msgstr ""
+
+#: searchform.php:15
+msgid "Search for:"
+msgstr ""
+
+#: searchform.php:16
+msgid "Search &hellip;"
+msgstr ""
+
+#: searchform.php:19
+msgid "Search"
+msgstr ""
+
+#: sidebar.php:16
+msgid "Blog sidebar"
+msgstr ""
+
+#: single.php:25
+msgid "Previous"
+msgstr ""
+
+#: single.php:26
+msgid "Next"
+msgstr ""
+
+#: template-parts/content/content-none.php:14
+msgid "Nothing here"
+msgstr ""
+
+#: template-parts/content/content-none.php:24
+#, php-format
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: template-parts/content/content-none.php:32
+msgid ""
+"Sorry, nothing matched your search terms. Please try again with different "
+"keywords."
+msgstr ""
+
+#: template-parts/content/content-none.php:35
+msgid "It looks like nothing was found here. Maybe try a search?"
+msgstr ""
+
+#: template-parts/content/content-page.php:28
+#: template-parts/content/content.php:45
+msgid "Pages:"
+msgstr ""
+
+#: template-parts/home/cta.php:14
+msgid "Get started"
+msgstr ""
+
+#: template-parts/home/cta.php:15
+msgid "Ready to make it yours?"
+msgstr ""
+
+#: template-parts/home/cta.php:17
+msgid ""
+"Everything on this page is a normal WordPress section — edit it from the "
+"Customizer, or replace this whole homepage with your own blocks."
+msgstr ""
+
+#: template-parts/home/cta.php:20
+msgid "Open Customizer"
+msgstr ""
+
+#: template-parts/home/cta.php:21
+msgid "Edit Pages"
+msgstr ""
+
+#: template-parts/home/features.php:16
+msgid "Fast by default"
+msgstr ""
+
+#: template-parts/home/features.php:17
+msgid "No page-builder bloat — just clean markup and CSS that loads quickly."
+msgstr ""
+
+#: template-parts/home/features.php:21
+msgid "Fully editable"
+msgstr ""
+
+#: template-parts/home/features.php:22
+msgid ""
+"Every section here is optional and works alongside the block editor — build "
+"the rest of your homepage with any block."
+msgstr ""
+
+#: template-parts/home/features.php:26
+msgid "WooCommerce ready"
+msgstr ""
+
+#: template-parts/home/features.php:27
+msgid ""
+"Product grids, cart drawer, checkout and account pages are styled out of the "
+"box."
+msgstr ""
+
+#: template-parts/home/features.php:31
+msgid "Wallet compatible"
+msgstr ""
+
+#: template-parts/home/features.php:32
+msgid ""
+"Detects popular WooCommerce wallet plugins and shows the balance in the "
+"header and account page."
+msgstr ""
+
+#: template-parts/home/features.php:42
+msgid "Why this theme"
+msgstr ""
+
+#: template-parts/home/features.php:43
+msgid "Everything you need, nothing you don't"
+msgstr ""
+
+#: template-parts/home/marquee.php:14
+msgid "Free shipping over $50"
+msgstr ""
+
+#: template-parts/home/marquee.php:15
+msgid "Secure checkout"
+msgstr ""
+
+#: template-parts/home/marquee.php:16
+msgid "24/7 support"
+msgstr ""
+
+#: template-parts/home/marquee.php:17
+msgid "Easy returns"
+msgstr ""
+
+#: template-parts/home/marquee.php:18
+msgid "Wallet top-ups anytime"
+msgstr ""
+
+#: template-parts/home/products.php:30
+msgid "Shop"
+msgstr ""
+
+#: template-parts/home/products.php:31
+msgid "Featured products"
+msgstr ""
+
+#: template-parts/home/products.php:47
+msgid "View all products"
+msgstr ""

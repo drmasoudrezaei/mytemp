@@ -88,6 +88,45 @@ function auroria_customize_register( $wp_customize ) {
 		'input_attrs' => array( 'min' => 10, 'max' => 140, 'step' => 5 ),
 	) );
 
+	/* ---- Section: Language & fonts (fa/ar/en, RTL) ------------------------- */
+	$wp_customize->add_section( 'auroria_language', array(
+		'title'       => __( 'Language, RTL & Fonts', 'auroria' ),
+		'panel'       => 'auroria_options',
+		'description' => __( 'Your site language is set under Settings > General — Auroria automatically switches to a right-to-left layout for Persian/Arabic. Use the options below for finer control, and see Auroria Settings in the admin menu for the full trilingual (fa/ar/en) guide.', 'auroria' ),
+	) );
+
+	$wp_customize->add_setting( 'auroria_force_rtl', array(
+		'default'           => false,
+		'sanitize_callback' => 'auroria_sanitize_checkbox',
+	) );
+	$wp_customize->add_control( 'auroria_force_rtl', array(
+		'type'    => 'checkbox',
+		'section' => 'auroria_language',
+		'label'   => __( 'Force RTL layout regardless of site language', 'auroria' ),
+	) );
+
+	$wp_customize->add_setting( 'auroria_use_google_fonts', array(
+		'default'           => true,
+		'sanitize_callback' => 'auroria_sanitize_checkbox',
+	) );
+	$wp_customize->add_control( 'auroria_use_google_fonts', array(
+		'type'        => 'checkbox',
+		'section'     => 'auroria_language',
+		'label'       => __( 'Load Poppins/Inter/Vazirmatn from Google Fonts', 'auroria' ),
+		'description' => __( 'Turn off to use each visitor\'s local system fonts instead — recommended if Google Fonts is slow or blocked for your audience.', 'auroria' ),
+	) );
+
+	$wp_customize->add_setting( 'auroria_show_language_switcher', array(
+		'default'           => true,
+		'sanitize_callback' => 'auroria_sanitize_checkbox',
+	) );
+	$wp_customize->add_control( 'auroria_show_language_switcher', array(
+		'type'        => 'checkbox',
+		'section'     => 'auroria_language',
+		'label'       => __( 'Show language switcher in header', 'auroria' ),
+		'description' => __( 'Only appears once a multilingual plugin (Polylang or WPML) is active and configured with more than one language.', 'auroria' ),
+	) );
+
 	/* ---- Section: Hero ----------------------------------------------------- */
 	$wp_customize->add_section( 'auroria_hero', array(
 		'title' => __( 'Homepage Hero', 'auroria' ),

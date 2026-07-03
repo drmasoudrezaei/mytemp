@@ -10,7 +10,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 ?>
 <!DOCTYPE html>
-<html <?php language_attributes(); ?>>
+<html lang="<?php echo esc_attr( str_replace( '_', '-', get_bloginfo( 'language' ) ) ); ?>" dir="<?php echo auroria_is_rtl() ? 'rtl' : 'ltr'; ?>">
 <head>
 	<meta charset="<?php bloginfo( 'charset' ); ?>">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
@@ -63,6 +63,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 			</nav>
 
 			<div class="auroria-header__actions">
+				<?php auroria_language_switcher(); ?>
+
 				<button type="button" class="auroria-icon-btn" data-auroria-theme-toggle aria-label="<?php esc_attr_e( 'Toggle dark mode', 'auroria' ); ?>">
 					<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
 				</button>

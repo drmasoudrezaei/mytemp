@@ -14,6 +14,18 @@ define( 'AURORIA_DIR', get_template_directory() );
 define( 'AURORIA_URI', get_template_directory_uri() );
 
 /**
+ * Whether the site should render right-to-left.
+ *
+ * True automatically for RTL locales (Persian, Arabic, ...) via core's
+ * is_rtl(), or when "Force RTL layout" is switched on in Theme Settings /
+ * the Customizer — handy for a primarily-Persian site whose WordPress
+ * language is still set to English.
+ */
+function auroria_is_rtl() {
+	return is_rtl() || (bool) get_theme_mod( 'auroria_force_rtl', false );
+}
+
+/**
  * Theme setup: supports, menus, image sizes, text domain.
  */
 function auroria_setup() {
@@ -148,8 +160,10 @@ add_action( 'widgets_init', 'auroria_widgets_init' );
  * Enqueue styles and scripts.
  */
 function auroria_scripts() {
-	$google_fonts = 'https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap';
-	wp_enqueue_style( 'auroria-fonts', $google_fonts, array(), null );
+	if ( get_theme_mod( 'auroria_use_google_fonts', true ) ) {
+		$google_fonts = 'https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap';
+		wp_enqueue_style( 'auroria-fonts', $google_fonts, array(), null );
+	}
 
 	wp_enqueue_style( 'auroria-style', get_stylesheet_uri(), array(), AURORIA_VERSION );
 	wp_enqueue_style( 'auroria-animations', AURORIA_URI . '/assets/css/animations.css', array( 'auroria-style' ), AURORIA_VERSION );
@@ -158,7 +172,7 @@ function auroria_scripts() {
 		wp_enqueue_style( 'auroria-woocommerce', AURORIA_URI . '/assets/css/woocommerce.css', array( 'auroria-style' ), AURORIA_VERSION );
 	}
 
-	if ( is_rtl() ) {
+	if ( auroria_is_rtl() ) {
 		wp_enqueue_style( 'auroria-rtl', AURORIA_URI . '/assets/css/rtl.css', array( 'auroria-style' ), AURORIA_VERSION );
 	}
 
@@ -188,6 +202,14 @@ function auroria_body_classes( $classes ) {
 	}
 	if ( class_exists( 'WooCommerce' ) ) {
 		$classes[] = 'auroria-has-woocommerce';
+	}
+	// Core only adds the "rtl" class for RTL locales; add it ourselves too
+	// when "Force RTL layout" is on for a locale core doesn't consider RTL.
+	if ( auroria_is_rtl() && ! in_array( 'rtl', $classes, true ) ) {
+		$classes[] = 'rtl';
+	}
+	if ( ! get_theme_mod( 'auroria_use_google_fonts', true ) ) {
+		$classes[] = 'auroria-fonts-system';
 	}
 	return $classes;
 }
@@ -238,7 +260,9 @@ add_action( 'wp_head', 'auroria_dynamic_css' );
  * authored with either editor preview correctly.
  */
 function auroria_editor_assets() {
-	wp_enqueue_style( 'auroria-editor-fonts', 'https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap', array(), null );
+	if ( get_theme_mod( 'auroria_use_google_fonts', true ) ) {
+		wp_enqueue_style( 'auroria-editor-fonts', 'https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap', array(), null );
+	}
 }
 add_action( 'enqueue_block_editor_assets', 'auroria_editor_assets' );
 
@@ -246,6 +270,8 @@ add_action( 'enqueue_block_editor_assets', 'auroria_editor_assets' );
 require AURORIA_DIR . '/inc/template-tags.php';
 require AURORIA_DIR . '/inc/template-functions.php';
 require AURORIA_DIR . '/inc/customizer.php';
+require AURORIA_DIR . '/inc/theme-settings.php';
+require AURORIA_DIR . '/inc/language.php';
 
 if ( class_exists( 'WooCommerce' ) ) {
 	require AURORIA_DIR . '/inc/woocommerce.php';
