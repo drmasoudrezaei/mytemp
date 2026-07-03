@@ -1,0 +1,746 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Auroria 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-03 20:55+0000\n"
+"PO-Revision-Date: 2026-07-03 21:01+0000\n"
+"Last-Translator: Auroria Theme <noreply@example.com>\n"
+"Language-Team: Persian\n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: 404.php:18
+msgid "This page took a wrong turn"
+msgstr "این صفحه به مسیر اشتباهی رفت"
+
+#: 404.php:19
+msgid ""
+"The page you were looking for doesn't exist. Try searching for what you "
+"need, or head back home."
+msgstr ""
+"صفحه‌ای که به دنبال آن بودید وجود ندارد. آنچه را نیاز دارید جستجو کنید یا به"
+" صفحه اصلی بازگردید."
+
+#: 404.php:22
+msgid "Back to Home"
+msgstr "بازگشت به صفحه اصلی"
+
+#: archive.php:22
+msgid "Archive"
+msgstr "بایگانی"
+
+#: comments.php:24
+msgid "One thought"
+msgstr "یک دیدگاه"
+
+#: comments.php:28
+#, php-format
+msgid "%s thought"
+msgid_plural "%s thoughts"
+msgstr[0] "%s دیدگاه"
+msgstr[1] "%s دیدگاه"
+
+#: comments.php:48
+msgid "Comments are closed."
+msgstr "دیدگاه‌ها بسته شده است."
+
+#: footer.php:30
+msgid "Footer"
+msgstr "پاورقی"
+
+#: footer.php:45 inc/customizer.php:284 inc/theme-settings.php:48
+msgid "Built with Auroria — add anything you like from here."
+msgstr "ساخته‌شده با Auroria — از اینجا هر چیزی که دوست دارید اضافه کنید."
+
+#: functions.php:54 header.php:54
+msgid "Primary"
+msgstr "اصلی"
+
+#: functions.php:59
+msgid "Secondary"
+msgstr "ثانویه"
+
+#: functions.php:64
+msgid "Accent"
+msgstr "تاکیدی"
+
+#: functions.php:69
+msgid "Ink"
+msgstr "تیره"
+
+#: functions.php:74
+msgid "Surface"
+msgstr "سطح"
+
+#: functions.php:79
+msgid "Surface Alt"
+msgstr "سطح جایگزین"
+
+#: functions.php:92
+msgid "Primary Menu"
+msgstr "منوی اصلی"
+
+#: functions.php:93
+msgid "Footer Menu"
+msgstr "منوی پاورقی"
+
+#: functions.php:115
+msgid "Blog Sidebar"
+msgstr "سایدبار وبلاگ"
+
+#: functions.php:117
+msgid "Shown on blog posts and archive pages."
+msgstr "در نوشته‌های وبلاگ و صفحات بایگانی نمایش داده می‌شود."
+
+#: functions.php:125
+msgid "Shop Sidebar"
+msgstr "سایدبار فروشگاه"
+
+#: functions.php:127
+msgid "Shown on WooCommerce shop and product pages."
+msgstr "در صفحات فروشگاه و محصولات ووکامرس نمایش داده می‌شود."
+
+#: functions.php:137
+#, php-format
+msgid "Footer Column %d"
+msgstr "ستون %d پاورقی"
+
+#: functions.php:139
+msgid "An easy drop zone — add any widget or block here."
+msgstr "یک ناحیه ساده برای افزودن — هر ابزارک یا بلوکی را اینجا اضافه کنید."
+
+#: functions.php:148
+msgid "Homepage Extra"
+msgstr "بخش اضافه صفحه اصلی"
+
+#: functions.php:150
+msgid ""
+"Optional widget area rendered near the bottom of the homepage — drop in "
+"anything you like."
+msgstr ""
+"ناحیه ابزارک اختیاری که نزدیک انتهای صفحه اصلی نمایش داده می‌شود — هر چیزی "
+"که دوست دارید اضافه کنید."
+
+#: header.php:22
+msgid "Skip to content"
+msgstr "رفتن به محتوا"
+
+#: header.php:68
+msgid "Toggle dark mode"
+msgstr "تغییر حالت تیره"
+
+#: header.php:77
+msgid "Toggle navigation menu"
+msgstr "تغییر نمایش منوی ناوبری"
+
+#: inc/customizer.php:19
+msgid "Auroria Theme Options"
+msgstr "تنظیمات قالب Auroria"
+
+#: inc/customizer.php:25
+msgid "Colors"
+msgstr "رنگ‌ها"
+
+#: inc/customizer.php:30 inc/theme-settings.php:57
+msgid "Primary color"
+msgstr "رنگ اصلی"
+
+#: inc/customizer.php:31 inc/theme-settings.php:62
+msgid "Secondary color"
+msgstr "رنگ ثانویه"
+
+#: inc/customizer.php:32 inc/theme-settings.php:67
+msgid "Accent color"
+msgstr "رنگ تاکیدی"
+
+#: inc/customizer.php:59 inc/theme-settings.php:72
+msgid "Corner roundness (px)"
+msgstr "گردی گوشه‌ها (پیکسل)"
+
+#: inc/customizer.php:65
+msgid "Animated Background"
+msgstr "پس‌زمینه متحرک"
+
+#: inc/customizer.php:67
+msgid ""
+"Controls the floating gradient blobs and canvas particle field used site-"
+"wide. Automatically disabled for visitors who request reduced motion."
+msgstr ""
+"کنترل حباب‌های گرادیانی شناور و میدان ذرات کانواس که در کل سایت استفاده "
+"می‌شود. برای بازدیدکنندگانی که حرکت کاهش‌یافته درخواست کرده‌اند به‌طور "
+"خودکار غیرفعال می‌شود."
+
+#: inc/customizer.php:77 inc/theme-settings.php:78
+msgid "Enable animated background"
+msgstr "فعال‌سازی پس‌زمینه متحرک"
+
+#: inc/customizer.php:87 inc/theme-settings.php:83
+msgid "Particle density"
+msgstr "تراکم ذرات"
+
+#: inc/customizer.php:93
+msgid "Language, RTL & Fonts"
+msgstr "زبان، راست‌چین و فونت‌ها"
+
+#: inc/customizer.php:95
+msgid ""
+"Your site language is set under Settings > General — Auroria automatically "
+"switches to a right-to-left layout for Persian/Arabic. Use the options below"
+" for finer control, and see Auroria Settings in the admin menu for the full "
+"trilingual (fa/ar/en) guide."
+msgstr ""
+"زبان سایت شما در تنظیمات > همگانی مشخص می‌شود — Auroria به‌طور خودکار برای "
+"فارسی/عربی چیدمان راست‌چین را فعال می‌کند. برای کنترل دقیق‌تر از گزینه‌های "
+"زیر استفاده کنید و برای راهنمای کامل سه‌زبانه (فارسی/عربی/انگلیسی) به "
+"«تنظیمات Auroria» در منوی مدیریت مراجعه کنید."
+
+#: inc/customizer.php:105 inc/theme-settings.php:29
+msgid "Force RTL layout regardless of site language"
+msgstr "اجبار چیدمان راست‌چین صرف‌نظر از زبان سایت"
+
+#: inc/customizer.php:115
+msgid "Load Poppins/Inter/Vazirmatn from Google Fonts"
+msgstr "بارگذاری فونت‌های Poppins/Inter/Vazirmatn از گوگل‌فونت"
+
+#: inc/customizer.php:116 inc/theme-settings.php:36
+msgid ""
+"Turn off to use each visitor's local system fonts instead — recommended if "
+"Google Fonts is slow or blocked for your audience."
+msgstr ""
+"برای استفاده از فونت‌های سیستمی محلی هر بازدیدکننده، این گزینه را غیرفعال "
+"کنید — در صورتی که گوگل‌فونت برای مخاطبان شما کند یا مسدود است، توصیه "
+"می‌شود."
+
+#: inc/customizer.php:126 inc/theme-settings.php:41
+msgid "Show language switcher in header"
+msgstr "نمایش تغییردهنده زبان در هدر"
+
+#: inc/customizer.php:127
+msgid ""
+"Only appears once a multilingual plugin (Polylang or WPML) is active and "
+"configured with more than one language."
+msgstr ""
+"تنها زمانی نمایش داده می‌شود که یک افزونه چندزبانه (Polylang یا WPML) فعال و"
+" با بیش از یک زبان تنظیم شده باشد."
+
+#: inc/customizer.php:132
+msgid "Homepage Hero"
+msgstr "بخش هیرو صفحه اصلی"
+
+#: inc/customizer.php:137 inc/theme-settings.php:95
+#: template-parts/home/hero.php:13
+msgid "Welcome"
+msgstr "خوش آمدید"
+
+#: inc/customizer.php:143 inc/theme-settings.php:94
+msgid "Eyebrow text"
+msgstr "متن کوچک بالای عنوان"
+
+#: inc/customizer.php:147 inc/theme-settings.php:100
+#: template-parts/home/hero.php:14
+msgid "Design that moves with you"
+msgstr "طراحی‌ای که همراه شما حرکت می‌کند"
+
+#: inc/customizer.php:153 inc/theme-settings.php:99
+msgid "Hero title"
+msgstr "عنوان هیرو"
+
+#: inc/customizer.php:157 inc/theme-settings.php:105
+#: template-parts/home/hero.php:15
+msgid "moves with you"
+msgstr "همراه شما حرکت می‌کند"
+
+#: inc/customizer.php:163 inc/theme-settings.php:104
+msgid "Gradient highlight (must be part of the title)"
+msgstr "برجسته‌سازی گرادیانی (باید بخشی از عنوان باشد)"
+
+#: inc/customizer.php:164
+msgid ""
+"This exact phrase inside the title above gets the animated gradient effect."
+msgstr "این عبارت دقیق داخل عنوان بالا، جلوه گرادیان متحرک را دریافت می‌کند."
+
+#: inc/customizer.php:168 inc/theme-settings.php:110
+msgid ""
+"A personal + WooCommerce theme with motion-rich backgrounds, a full "
+"Customizer, and building blocks for any element you want to add."
+msgstr ""
+"یک قالب شخصی و ووکامرسی با پس‌زمینه‌های پر از حرکت، شخصی‌سازی کامل و "
+"بلوک‌های سازنده برای هر المانی که بخواهید اضافه کنید."
+
+#: inc/customizer.php:174 inc/theme-settings.php:109
+msgid "Hero subtitle"
+msgstr "زیرعنوان هیرو"
+
+#: inc/customizer.php:178 inc/theme-settings.php:115
+#: template-parts/home/hero.php:27
+msgid "Shop Now"
+msgstr "همین حالا خرید کنید"
+
+#: inc/customizer.php:184 inc/theme-settings.php:114
+msgid "Primary button text"
+msgstr "متن دکمه اصلی"
+
+#: inc/customizer.php:194 inc/theme-settings.php:119
+msgid "Primary button URL"
+msgstr "آدرس دکمه اصلی"
+
+#: inc/customizer.php:198 inc/theme-settings.php:125
+#: template-parts/home/hero.php:29
+msgid "Learn More"
+msgstr "بیشتر بدانید"
+
+#: inc/customizer.php:204 inc/theme-settings.php:124
+msgid "Secondary button text"
+msgstr "متن دکمه دوم"
+
+#: inc/customizer.php:214 inc/theme-settings.php:129
+msgid "Secondary button URL"
+msgstr "آدرس دکمه دوم"
+
+#: inc/customizer.php:219
+msgid "Homepage Sections"
+msgstr "بخش‌های صفحه اصلی"
+
+#: inc/customizer.php:221
+msgid ""
+"Toggle the ready-made sections on front-page.php. Turn any of these off if "
+"you would rather build the homepage yourself with the block editor + a "
+"static front page."
+msgstr ""
+"بخش‌های آماده صفحه اصلی را فعال یا غیرفعال کنید. اگر ترجیح می‌دهید خودتان "
+"صفحه اصلی را با ویرایشگر بلوک و یک صفحه ثابت بسازید، هر کدام را می‌توانید "
+"خاموش کنید."
+
+#: inc/customizer.php:225 inc/theme-settings.php:134
+msgid "Show hero section"
+msgstr "نمایش بخش هیرو"
+
+#: inc/customizer.php:226 inc/theme-settings.php:139
+msgid "Show features grid"
+msgstr "نمایش شبکه ویژگی‌ها"
+
+#: inc/customizer.php:227 inc/theme-settings.php:144
+msgid "Show featured products (requires WooCommerce)"
+msgstr "نمایش محصولات ویژه (نیازمند ووکامرس)"
+
+#: inc/customizer.php:228 inc/theme-settings.php:149
+msgid "Show scrolling logo/text marquee"
+msgstr "نمایش نوار متحرک لوگو/متن"
+
+#: inc/customizer.php:229 inc/theme-settings.php:154
+msgid "Show call-to-action band"
+msgstr "نمایش نوار فراخوان به اقدام"
+
+#: inc/customizer.php:230 inc/theme-settings.php:159
+msgid "Show \"Homepage Extra\" widget area"
+msgstr "نمایش ناحیه ابزارک «بخش اضافه صفحه اصلی»"
+
+#: inc/customizer.php:247 inc/theme-settings.php:165
+msgid "Social Links"
+msgstr "شبکه‌های اجتماعی"
+
+#: inc/customizer.php:267
+msgid "Wallet Display"
+msgstr "نمایش کیف پول"
+
+#: inc/customizer.php:269
+msgid ""
+"Auroria auto-detects popular WooCommerce wallet plugins (WooCommerce Wallet "
+"System, YITH Wallet, WC Wallet). These options control how/where the balance"
+" is shown."
+msgstr ""
+"Auroria به‌طور خودکار افزونه‌های محبوب کیف پول ووکامرس (WooCommerce Wallet "
+"System، YITH Wallet، WC Wallet) را شناسایی می‌کند. این گزینه‌ها نحوه و محل "
+"نمایش موجودی را کنترل می‌کنند."
+
+#: inc/customizer.php:279 inc/theme-settings.php:180
+msgid "Show wallet balance pill in the header (logged-in users)"
+msgstr "نمایش برچسب موجودی کیف پول در هدر (برای کاربران واردشده)"
+
+#: inc/customizer.php:290 inc/theme-settings.php:47
+msgid "Footer credit text"
+msgstr "متن اعتبار پاورقی"
+
+#: inc/template-functions.php:65
+msgid "Edit"
+msgstr "ویرایش"
+
+#: inc/template-functions.php:68
+msgid "Your comment is awaiting moderation."
+msgstr "دیدگاه شما در انتظار تأیید است."
+
+#: inc/template-functions.php:115
+msgid "Auroria"
+msgstr "Auroria"
+
+#: inc/template-functions.php:120
+msgid "Auroria: Call to action banner"
+msgstr "Auroria: بنر فراخوان به اقدام"
+
+#: inc/template-functions.php:121
+msgid "A gradient call-to-action band with a heading, text and button."
+msgstr "یک نوار گرادیانی فراخوان به اقدام با عنوان، متن و دکمه."
+
+#: inc/template-functions.php:126
+msgid "Ready to get started?"
+msgstr "آماده شروع هستید؟"
+
+#: inc/template-functions.php:129
+msgid ""
+"Add your own pitch here — this block is a normal Group block, style it "
+"however you like."
+msgstr ""
+"پیشنهاد خودتان را اینجا اضافه کنید — این بلوک یک بلوک گروه معمولی است، آن را"
+" هرطور دوست دارید استایل دهید."
+
+#: inc/template-functions.php:133
+msgid "Get Started"
+msgstr "شروع کنید"
+
+#: inc/template-tags.php:44
+msgid "by"
+msgstr "نوشته"
+
+#: inc/template-tags.php:57
+msgid ", "
+msgstr "، "
+
+#: inc/template-tags.php:62
+msgctxt "list item separator"
+msgid ", "
+msgstr "، "
+
+#: inc/template-tags.php:71
+msgid "Leave a comment"
+msgstr "ارسال دیدگاه"
+
+#: inc/template-tags.php:72
+msgid "1 Comment"
+msgstr "1 دیدگاه"
+
+#: inc/template-tags.php:73
+msgid "% Comments"
+msgstr "% دیدگاه"
+
+#: inc/template-tags.php:82 template-parts/content/content-page.php:41
+#, php-format
+msgid "Edit <span class=\"screen-reader-text\">%s</span>"
+msgstr "ویرایش <span class=\"screen-reader-text\">%s</span>"
+
+#: inc/theme-settings.php:25
+msgid "General & Language"
+msgstr "عمومی و زبان"
+
+#: inc/theme-settings.php:30
+msgid ""
+"Site language is set under Settings > General. Persian and Arabic already "
+"render RTL automatically — use this only to force RTL under another "
+"language."
+msgstr ""
+"زبان سایت در تنظیمات > همگانی مشخص می‌شود. فارسی و عربی به‌طور خودکار "
+"راست‌چین نمایش داده می‌شوند — از این گزینه فقط برای اجبار راست‌چین تحت زبان "
+"دیگر استفاده کنید."
+
+#: inc/theme-settings.php:35
+msgid "Load Poppins / Inter / Vazirmatn from Google Fonts"
+msgstr "بارگذاری Poppins / Inter / Vazirmatn از گوگل‌فونت"
+
+#: inc/theme-settings.php:42
+msgid ""
+"Only appears once Polylang or WPML is active and configured with more than "
+"one language."
+msgstr ""
+"تنها زمانی ظاهر می‌شود که Polylang یا WPML فعال و با بیش از یک زبان پیکربندی"
+" شده باشد."
+
+#: inc/theme-settings.php:53
+msgid "Design"
+msgstr "طراحی"
+
+#: inc/theme-settings.php:90
+msgid "Homepage"
+msgstr "صفحه اصلی"
+
+#: inc/theme-settings.php:176 inc/wallet.php:178
+msgid "Wallet"
+msgstr "کیف پول"
+
+#: inc/theme-settings.php:190 inc/theme-settings.php:191
+#: inc/theme-settings.php:258
+msgid "Auroria Settings"
+msgstr "تنظیمات Auroria"
+
+#: inc/theme-settings.php:261
+msgid "Settings saved."
+msgstr "تنظیمات ذخیره شد."
+
+#: inc/theme-settings.php:279
+#, php-format
+msgid ""
+"Current site language: %1$s — change it under %2$s if you want Persian, "
+"Arabic or English to be the primary language WordPress itself uses (admin "
+"emails, date formats, etc.)."
+msgstr ""
+"زبان فعلی سایت: %1$s — اگر می‌خواهید فارسی، عربی یا انگلیسی زبان اصلی مورد "
+"استفاده خود وردپرس باشد (ایمیل‌های مدیریت، قالب تاریخ و غیره)، آن را در %2$s"
+" تغییر دهید."
+
+#: inc/theme-settings.php:281
+msgid "Settings > General"
+msgstr "تنظیمات > همگانی"
+
+#: inc/theme-settings.php:289
+#, php-format
+msgid "Current text direction: %s"
+msgstr "جهت متن فعلی: %s"
+
+#: inc/theme-settings.php:290
+msgid "RTL (right-to-left)"
+msgstr "راست‌چین (RTL)"
+
+#: inc/theme-settings.php:290
+msgid "LTR (left-to-right)"
+msgstr "چپ‌چین (LTR)"
+
+#: inc/theme-settings.php:296
+msgid "Multilingual plugin detected — the header language switcher is active."
+msgstr "افزونه چندزبانه شناسایی شد — تغییردهنده زبان در هدر فعال است."
+
+#: inc/theme-settings.php:300
+msgid "No multilingual plugin detected yet."
+msgstr "هنوز افزونه چندزبانه‌ای شناسایی نشده است."
+
+#: inc/theme-settings.php:302
+msgid ""
+"For a real trilingual site (Persian + Arabic + English), install the free "
+"Polylang plugin (or WPML) — Auroria automatically styles its language "
+"switcher once it is configured."
+msgstr ""
+"برای یک سایت واقعاً سه‌زبانه (فارسی + عربی + انگلیسی)، افزونه رایگان "
+"Polylang (یا WPML) را نصب کنید — Auroria به محض پیکربندی، ظاهر تغییردهنده "
+"زبان آن را به‌طور خودکار هماهنگ می‌کند."
+
+#: inc/theme-settings.php:312
+msgid ""
+"Auroria auto-detects WooCommerce Wallet System, YITH WooCommerce Wallet, or "
+"a generic user-meta wallet. To wire in a different plugin, use the "
+"auroria_wallet_provider filter documented in inc/wallet.php."
+msgstr ""
+"Auroria به‌طور خودکار WooCommerce Wallet System، YITH WooCommerce Wallet یا "
+"یک کیف پول عمومی مبتنی بر یوزرمتا را شناسایی می‌کند. برای اتصال افزونه "
+"دیگری، از فیلتر auroria_wallet_provider که در inc/wallet.php مستند شده "
+"استفاده کنید."
+
+#: inc/theme-settings.php:336
+msgid "Save Changes"
+msgstr "ذخیره تغییرات"
+
+#: inc/theme-settings.php:343
+#, php-format
+msgid "These settings are shared with the live-preview Customizer — %s."
+msgstr "این تنظیمات با شخصی‌ساز پیش‌نمایش زنده مشترک است — %s."
+
+#: inc/theme-settings.php:344
+msgid "open it here"
+msgstr "اینجا بازش کنید"
+
+#: inc/theme-settings.php:364
+msgid "Enabled"
+msgstr "فعال"
+
+#: inc/wallet.php:145
+msgid "Wallet Balance"
+msgstr "موجودی کیف پول"
+
+#: inc/wallet.php:148
+msgid "View Wallet"
+msgstr "مشاهده کیف پول"
+
+#: inc/wallet.php:149
+msgid "Top Up"
+msgstr "شارژ کیف پول"
+
+#: inc/woocommerce.php:89
+msgid "Open cart"
+msgstr "باز کردن سبد خرید"
+
+#: inc/woocommerce.php:105
+msgid "Shopping cart"
+msgstr "سبد خرید"
+
+#: inc/woocommerce.php:107
+msgid "Your Cart"
+msgstr "سبد خرید شما"
+
+#: inc/woocommerce.php:108
+msgid "Close cart"
+msgstr "بستن سبد خرید"
+
+#: search.php:25
+#, php-format
+msgid "Search Results for: %s"
+msgstr "نتایج جستجو برای: %s"
+
+#: searchform.php:15
+msgid "Search for:"
+msgstr "جستجو برای:"
+
+#: searchform.php:16
+msgid "Search &hellip;"
+msgstr "جستجو…"
+
+#: searchform.php:19
+msgid "Search"
+msgstr "جستجو"
+
+#: sidebar.php:16
+msgid "Blog sidebar"
+msgstr "سایدبار وبلاگ"
+
+#: single.php:25
+msgid "Previous"
+msgstr "قبلی"
+
+#: single.php:26
+msgid "Next"
+msgstr "بعدی"
+
+#: template-parts/content/content-none.php:14
+msgid "Nothing here"
+msgstr "چیزی یافت نشد"
+
+#: template-parts/content/content-none.php:24
+#, php-format
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+"آماده انتشار اولین نوشته خود هستید؟ <a href=\"%1$s\">از اینجا شروع کنید</a>."
+
+#: template-parts/content/content-none.php:32
+msgid ""
+"Sorry, nothing matched your search terms. Please try again with different "
+"keywords."
+msgstr ""
+"متأسفانه چیزی با عبارت جستجوی شما مطابقت نداشت. لطفاً با کلمات کلیدی دیگری "
+"دوباره امتحان کنید."
+
+#: template-parts/content/content-none.php:35
+msgid "It looks like nothing was found here. Maybe try a search?"
+msgstr "به نظر می‌رسد چیزی اینجا پیدا نشد. شاید بخواهید جستجو کنید؟"
+
+#: template-parts/content/content-page.php:28
+#: template-parts/content/content.php:45
+msgid "Pages:"
+msgstr "صفحات:"
+
+#: template-parts/home/cta.php:14
+msgid "Get started"
+msgstr "شروع کنید"
+
+#: template-parts/home/cta.php:15
+msgid "Ready to make it yours?"
+msgstr "آماده‌اید آن را مال خودتان کنید؟"
+
+#: template-parts/home/cta.php:17
+msgid ""
+"Everything on this page is a normal WordPress section — edit it from the "
+"Customizer, or replace this whole homepage with your own blocks."
+msgstr ""
+"همه چیز در این صفحه یک بخش معمولی وردپرسی است — آن را از شخصی‌ساز ویرایش "
+"کنید یا کل این صفحه اصلی را با بلوک‌های خودتان جایگزین کنید."
+
+#: template-parts/home/cta.php:20
+msgid "Open Customizer"
+msgstr "باز کردن شخصی‌ساز"
+
+#: template-parts/home/cta.php:21
+msgid "Edit Pages"
+msgstr "ویرایش صفحات"
+
+#: template-parts/home/features.php:16
+msgid "Fast by default"
+msgstr "سریع به‌صورت پیش‌فرض"
+
+#: template-parts/home/features.php:17
+msgid "No page-builder bloat — just clean markup and CSS that loads quickly."
+msgstr ""
+"بدون سنگینی صفحه‌ساز — فقط کدهای تمیز HTML و CSS که سریع بارگذاری می‌شوند."
+
+#: template-parts/home/features.php:21
+msgid "Fully editable"
+msgstr "کاملاً قابل ویرایش"
+
+#: template-parts/home/features.php:22
+msgid ""
+"Every section here is optional and works alongside the block editor — build "
+"the rest of your homepage with any block."
+msgstr ""
+"هر بخش اینجا اختیاری است و همراه با ویرایشگر بلوک کار می‌کند — بقیه صفحه "
+"اصلی را با هر بلوکی که بخواهید بسازید."
+
+#: template-parts/home/features.php:26
+msgid "WooCommerce ready"
+msgstr "آماده برای ووکامرس"
+
+#: template-parts/home/features.php:27
+msgid ""
+"Product grids, cart drawer, checkout and account pages are styled out of the"
+" box."
+msgstr ""
+"شبکه محصولات، کشوی سبد خرید، تسویه‌حساب و صفحات حساب کاربری از ابتدا "
+"استایل‌دهی شده‌اند."
+
+#: template-parts/home/features.php:31
+msgid "Wallet compatible"
+msgstr "سازگار با کیف پول"
+
+#: template-parts/home/features.php:32
+msgid ""
+"Detects popular WooCommerce wallet plugins and shows the balance in the "
+"header and account page."
+msgstr ""
+"افزونه‌های محبوب کیف پول ووکامرس را شناسایی می‌کند و موجودی را در هدر و صفحه"
+" حساب کاربری نمایش می‌دهد."
+
+#: template-parts/home/features.php:42
+msgid "Why this theme"
+msgstr "چرا این قالب"
+
+#: template-parts/home/features.php:43
+msgid "Everything you need, nothing you don't"
+msgstr "هر چیزی که نیاز دارید، بدون هیچ چیز اضافه"
+
+#: template-parts/home/marquee.php:14
+msgid "Free shipping over $50"
+msgstr "ارسال رایگان برای خریدهای بالای ۵۰ دلار"
+
+#: template-parts/home/marquee.php:15
+msgid "Secure checkout"
+msgstr "تسویه‌حساب امن"
+
+#: template-parts/home/marquee.php:16
+msgid "24/7 support"
+msgstr "پشتیبانی ۲۴/۷"
+
+#: template-parts/home/marquee.php:17
+msgid "Easy returns"
+msgstr "بازگشت آسان کالا"
+
+#: template-parts/home/marquee.php:18
+msgid "Wallet top-ups anytime"
+msgstr "شارژ کیف پول در هر زمان"
+
+#: template-parts/home/products.php:30
+msgid "Shop"
+msgstr "فروشگاه"
+
+#: template-parts/home/products.php:31
+msgid "Featured products"
+msgstr "محصولات ویژه"
+
+#: template-parts/home/products.php:47
+msgid "View all products"
+msgstr "مشاهده همه محصولات"

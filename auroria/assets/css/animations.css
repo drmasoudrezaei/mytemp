@@ -1,0 +1,79 @@
+/*
+ * Auroria - motion layer
+ * Extra keyframes and motion utilities. Kept separate from style.css so it
+ * can be dequeued entirely when a visitor (or the Customizer toggle) asks
+ * for reduced motion, without touching layout styles.
+ */
+
+@keyframes auroria-fade-up{
+	from{ opacity:0; transform:translateY(20px); }
+	to{ opacity:1; transform:translateY(0); }
+}
+@keyframes auroria-pulse{
+	0%,100%{ box-shadow:0 0 0 0 rgba(109,94,252,.35); }
+	50%{ box-shadow:0 0 0 10px rgba(109,94,252,0); }
+}
+@keyframes auroria-spin{ to{ transform:rotate(360deg); } }
+@keyframes auroria-gradient-pan{
+	0%{ background-position:0% 50%; }
+	50%{ background-position:100% 50%; }
+	100%{ background-position:0% 50%; }
+}
+@keyframes auroria-marquee{
+	from{ transform:translateX(0); }
+	to{ transform:translateX(-50%); }
+}
+@keyframes auroria-shimmer{
+	from{ background-position:-200% 0; }
+	to{ background-position:200% 0; }
+}
+
+.auroria-animate-in{ animation:auroria-fade-up .7s var(--auroria-ease) both; }
+.auroria-animate-in.delay-1{ animation-delay:.08s; }
+.auroria-animate-in.delay-2{ animation-delay:.16s; }
+.auroria-animate-in.delay-3{ animation-delay:.24s; }
+.auroria-animate-in.delay-4{ animation-delay:.32s; }
+
+.auroria-gradient-text-anim{
+	background:linear-gradient(90deg,var(--auroria-primary),var(--auroria-secondary),var(--auroria-accent),var(--auroria-primary));
+	background-size:300% auto;
+	-webkit-background-clip:text; background-clip:text; color:transparent;
+	animation:auroria-gradient-pan 8s ease infinite;
+}
+.auroria-pulse-dot{ animation:auroria-pulse 2.4s infinite; border-radius:50%; }
+.auroria-spinner{
+	width:22px; height:22px; border-radius:50%; border:3px solid var(--auroria-border);
+	border-top-color:var(--auroria-primary); animation:auroria-spin .7s linear infinite;
+}
+.auroria-skeleton{
+	background:linear-gradient(90deg,var(--auroria-surface-alt) 25%,var(--auroria-border) 37%,var(--auroria-surface-alt) 63%);
+	background-size:400% 100%;
+	animation:auroria-shimmer 1.4s ease infinite;
+	border-radius:var(--auroria-radius-sm);
+}
+
+.auroria-marquee{ overflow:hidden; white-space:nowrap; mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent); }
+.auroria-marquee__track{ display:inline-flex; gap:3rem; animation:auroria-marquee 22s linear infinite; }
+.auroria-marquee:hover .auroria-marquee__track{ animation-play-state:paused; }
+
+/* Tilt / magnetic hover for cards and buttons, driven by main.js setting
+   --tiltX/--tiltY custom properties on pointer move */
+.auroria-tilt{
+	transform:perspective(800px) rotateX(var(--tiltY,0)) rotateY(var(--tiltX,0));
+	transition:transform .25s var(--auroria-ease);
+	transform-style:preserve-3d;
+}
+
+/* Cursor-follow glow used on hero / CTA sections */
+.auroria-glow-surface{ position:relative; overflow:hidden; }
+.auroria-glow-surface::before{
+	content:""; position:absolute; inset:0; pointer-events:none; opacity:0;
+	background:radial-gradient(320px circle at var(--mx,50%) var(--my,50%), rgba(109,94,252,.25), transparent 70%);
+	transition:opacity .3s var(--auroria-ease);
+}
+.auroria-glow-surface:hover::before{ opacity:1; }
+
+@media (prefers-reduced-motion:reduce){
+	.auroria-animate-in, .auroria-gradient-text-anim, .auroria-pulse-dot, .auroria-spinner,
+	.auroria-skeleton, .auroria-marquee__track, .auroria-tilt{ animation:none!important; transition:none!important; transform:none!important; }
+}
